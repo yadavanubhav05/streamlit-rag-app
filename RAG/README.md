@@ -85,7 +85,7 @@ Upload → Index → Ask → Retrieve → Answer (with citations)
 
 Below are snapshots of the RAG app workflow:
 
-![Upload](RAG/1.jpg)
-![Index](RAG/2.jpg)
-![Query](RAG/3.jpg)
-![Response](RAG/4.jpg)
+![Upload](1.jpg)
+![Index](2.jpg)
+![Query](3.jpg)
+![Response](4.jpg)
