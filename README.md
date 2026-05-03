@@ -14,6 +14,7 @@ Get answers with source citations
 📌 Responses include citations
 ⚡ Lightweight Streamlit UI
 🏗️ Project Structure
+
 RAG/
 │
 ├── app/
@@ -83,6 +84,8 @@ Upload → Index → Ask → Retrieve → Answer (with citations)
 
 📸 In Action
 
+Below are snapshots of the RAG app workflow:
+
 <img width="885" height="588" alt="1" src="https://github.com/user-attachments/assets/eb05a68b-2b62-485e-8e37-3cb1e809443b" />
 
 <img width="1062" height="867" alt="2" src="https://github.com/user-attachments/assets/557f83b9-7a67-4992-aa79-fa75d1318ad6" />
@@ -90,10 +93,3 @@ Upload → Index → Ask → Retrieve → Answer (with citations)
 <img width="928" height="687" alt="3" src="https://github.com/user-attachments/assets/7101c155-1b6c-4d99-abae-60b66145d1ac" />
 
 <img width="947" height="656" alt="4" src="https://github.com/user-attachments/assets/7d5ffd83-a5c7-462c-813a-b152f4818500" />
-
-
-
-
-
-Below are snapshots of the RAG app workflow:
-
