@@ -1,0 +1,6 @@
+Kubernetes is a DevOps concept.
+Pods are smallest deployable unit.
+Deployment manages replicas.
+Service exposes pods.
+Ingress manages external access.
+ConfigMap stores config.

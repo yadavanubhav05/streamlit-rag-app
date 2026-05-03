@@ -1,0 +1,18 @@
+openai>= 1.40.0
+python-dotenv>= 1.0.1
+rich>= 13.7.0
+tiktoken>= 0.7.0
+langchain 
+langchain-core 
+langchain-openai 
+langchain-community
+pypdf>=6.0.0
+docx2txt>=0.8.0
+langchain-text-splitters>=0.1.0
+faiss-cpu
+python-dotenv
+streamlit
+sentence-transformers
+google-generativeai
+pypdf
+numpy
